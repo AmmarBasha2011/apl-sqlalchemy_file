@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة sqlalchemy_file للغة APL
 
 مكتبة sqlalchemy_file للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlalchemy_file`.
